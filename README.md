@@ -1,0 +1,2 @@
+# E22-900M30S-E22P-915M30S-OR-E28-2G4M27SX-E28-2G4M20SX-Generic-ESP32-C3-C5-C6-OR-Any-XIAO-ESP-Board
+This repo is an archive of my PCB joiner board that neatens up the wiring when combining a LoRa module, such as the Ebyte E22-900M30S (915MHz LoRa, 30dBm / 1W) or the Ebyte E28-2G4M27SX (2.4GHz LoRa, 27dBm / 0.5W), and the newest addition includes an optional Solar MPPT board with selectable panel voltages.
