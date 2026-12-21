@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MPPT-import-fps") (type "KiCad") (uri "${KIPRJMOD}/MPPT-import-fps.pretty") (options "kicad_import_cache=1") (descr ""))
+)
